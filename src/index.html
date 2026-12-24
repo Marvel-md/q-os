@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="pro">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Q-OS</title>
+<style>
+/*FONTS*/
+/*CSS*/
+</style>
+</head>
+<body>
+<canvas id="wall" aria-hidden="true"></canvas>
+<main id="desk"><nav class="icons" aria-label="Apps"></nav></main>
+<div id="start" class="pop" hidden role="menu" aria-label="Start menu"></div>
+<div id="notes" class="pop" hidden role="dialog" aria-label="Notifications"></div>
+<div id="help" class="pop" hidden role="dialog" aria-label="Q-Help"></div>
+<footer id="bar">
+  <button class="start" id="b-start" aria-expanded="false" aria-label="Start"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="#f5ae1b"/><path d="M14 2a12 12 0 0 1 0 24z" fill="#4a3fb5"/><circle cx="14" cy="14" r="12" fill="none" stroke="#12304a" stroke-width="2"/></svg><span>Start</span></button>
+  <div id="tasks"></div>
+  <div class="tray">
+    <button class="tr" id="temp"></button>
+    <button class="tr" id="b-notes" aria-expanded="false" aria-label="Notifications" title="Notifications" hidden><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8.500a5 5 0 0 1 10 0c0 4.500 1.700 5.500 1.700 5.500H3.300S5 13 5 8.500zM8.300 16.500a1.900 1.900 0 0 0 3.400 0"/></svg><b id="nc" hidden></b></button>
+    <button class="tr" id="b-help" aria-expanded="false" title="Plain answers to common questions"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M7.700 7.800a2.400 2.400 0 1 1 3.400 2.200c-.8.400-1.100.900-1.100 1.600M10 14.300v.1"/></svg><span class="ht">Q-Help</span></button>
+    <div class="seg" id="space" role="group" aria-label="Workspace"><button data-s="research" title="Research labs">Research</button><button data-s="learn" title="Friendly demos and games">Learn</button></div>
+    <button class="mode" id="mode" role="switch" aria-checked="false" aria-label="Nerd Mode" title="Switch every app between everyday words and technical terms"><span>Plain English</span><span>Nerd Mode</span></button>
+    <time class="tr clock"></time>
+  </div>
+</footer>
+<div id="toast" class="off" role="status"></div>
+<script>
+'use strict';
+/*JS*/
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "q-os",
+  "version": "1.0.0",
+  "description": "A desktop system for quantum computing: build circuits, run them on simulated or real IBM chips, predict the noise and find out what caused it",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node app/qos.js",
+    "build": "python3 build.py",
+    "test": "node tests/run.js",
+    "test:all": "node tests/run.js --browser"
+  }
+}

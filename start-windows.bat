@@ -10,5 +10,5 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-node qos.js
+node app\qos.js
 pause
